@@ -60,6 +60,9 @@ Site estático publicado pelo GitHub Pages direto da branch `main` (cada push va
 - **SEO:** a inicial tem `twitter:card` e dados estruturados (organização, site e os dois apps, grátis, com os links das
   lojas). Sem nota/avaliação nos dados estruturados: o Google só aceita nota real.
   `/android` e `/windows` são `noindex` (abrem a loja sozinhas; servem para anúncios e links) e ficam **fora** do `sitemap.xml`.
+- **Sem pulo ao carregar (`/android` e `/windows`):** um script curto logo depois dos quadros (`mostra-cedo`) já mostra o
+  quadro certo do aparelho (e o QR no `/windows`) antes do primeiro desenho; o script do fim repete sem efeito. Ao mudar
+  a detecção de aparelho no script do fim, mudar ali também.
 - **Medir:** Lighthouse (`npx lighthouse`). Neste PC o Kaspersky injeta um script em toda página; medir com
   `--blocked-url-patterns="*kaspersky-labs.com*"`. O `/android` no perfil de celular abre o Google Play sozinho, então
   medir com `--preset=desktop`.

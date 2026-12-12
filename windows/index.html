@@ -170,7 +170,7 @@ h1{margin:0 0 4px; font-weight:900; font-size:1.35rem; color:var(--gold); letter
 .phone img{display:block; width:100%; height:auto; border-radius:10px}
 .phone::after{content:""; position:absolute; left:50%; bottom:3px; width:18px; height:3px; margin-left:-9px; border-radius:2px; background:rgba(245,197,66,.7)}
 .qrwrap{margin-top:14px; text-align:center}
-.qrbox{width:150px; margin:0 auto 6px; border:3px solid var(--gold); border-radius:12px; overflow:hidden; background:#fff; box-shadow:0 0 0 5px rgba(245,197,66,.15),0 8px 22px rgba(0,0,0,.4)}
+.qrbox{width:150px; aspect-ratio:1; margin:0 auto 6px; border:3px solid var(--gold); border-radius:12px; overflow:hidden; background:#fff; box-shadow:0 0 0 5px rgba(245,197,66,.15),0 8px 22px rgba(0,0,0,.4)}
 .qrbox svg{display:block; width:100%; height:auto}
 .qrwrap p{margin:0; font-size:.85rem; color:var(--muted)}
 .promo .badge{margin-top:12px}
@@ -326,6 +326,7 @@ h1{font-size:clamp(1.12rem,4.6vw,1.45rem)}
     </div>
     <a class="badge" id="playBtn" href="https://play.google.com/store/apps/details?id=site.galardao" data-goatcounter-click="clique-google-play" data-goatcounter-title="Clicou no Google Play"><img src="selo_google_play_ptbr.png" alt="Disponível no Google Play" width="646" height="250"></a>
   </section>
+  <script>/* mostra-cedo: decide os quadros antes do 1º desenho, para a página não pular (o script do fim repete sem efeito) */(function(){var u=navigator.userAgent||"",m=/Android|iPhone|iPad|iPod|Mobile/i.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1);document.getElementById(/Windows NT/i.test(u)&&!m?"win":"other").classList.remove("hide");document.getElementById("qrWrap").classList.remove("hide");document.querySelector(".promo").classList.add("tem-qr");})();</script>
   </div>
 
   <noscript>
