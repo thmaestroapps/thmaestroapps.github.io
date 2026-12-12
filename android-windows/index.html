@@ -10,11 +10,10 @@
 <link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192.png">
 <link rel="icon" type="image/png" sizes="96x96" href="../img/favicon-96.png">
 <link rel="icon" type="image/png" sizes="48x48" href="../img/favicon-48.png">
-<link rel="icon" type="image/png" sizes="64x64" href="../android/favicon.png">
-<link rel="apple-touch-icon" href="../android/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="64x64" href="../img/favicon.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Roboto";font-style:normal;font-weight:400 900;font-display:swap;src:url(/fonts/roboto-latin.woff2) format("woff2")}</style>
 <style>
 :root{--navy-0:#070d33;--navy-1:#0b1446;--navy-2:#0e1e5b;--purple:#3b1f6e;--deep:#1a0a3a;--gold:#f5c542;--gold-2:#d9a020;--gold-soft:#ffe08a;--muted:#c9cdf0}
 *{box-sizing:border-box}
@@ -39,7 +38,7 @@ h1{margin:0 0 4px;font-weight:900;font-size:clamp(1.12rem,4.6vw,1.45rem);color:v
 </head>
 <body>
 <main>
-  <img class="title" src="../img/titulo.webp" alt="Show do Galardão" width="900" height="239">
+  <img class="title" fetchpriority="high" src="../img/titulo.webp" alt="Show do Galardão" width="900" height="239">
 
   <!-- Fica visível só enquanto detecta o aparelho, ou se não for Android nem Windows (iPhone, Mac, Linux…) ou sem JavaScript -->
   <section class="panel" id="escolha" aria-live="polite">

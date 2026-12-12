@@ -20,9 +20,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="../img/favicon-48.png">
 <link rel="icon" type="image/png" sizes="64x64" href="../img/favicon.png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Roboto";font-style:normal;font-weight:400 900;font-display:swap;src:url(/fonts/roboto-latin.woff2) format("woff2")}</style>
 <link rel="stylesheet" href="../css/site.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -37,7 +36,7 @@
 
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="../"><img src="../img/logo_thmaestro.webp" alt="" width="40" height="40">TH Maestro Apps</a>
+    <a class="brand" href="../"><img src="../img/logo_thmaestro-128.webp" alt="" width="40" height="40">TH Maestro Apps</a>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">☰</button>
     <ul class="menu" id="menu">
       <li><a href="../">Início</a></li>

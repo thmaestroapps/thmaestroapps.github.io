@@ -47,6 +47,23 @@ Site estático publicado pelo GitHub Pages direto da branch `main` (cada push va
 - **Desempenho:** animar só `opacity` e `transform`. Nada de animar sombras, filtros ou recortes grandes (travava o
   celular no fim da página). No toque (`pointer:coarse`) a aurora do fundo fica parada e os aparelhos não inclinam em 3D.
 
+## Fonte, imagens e SEO (otimização de 12/12/2026)
+
+- **Fonte:** Roboto servida pelo próprio site (`fonts/roboto-latin.woff2`, fonte variável 400–900, só o subconjunto latino,
+  licença OFL), com `preload` e `@font-face` embutido no `<head>` de cada página. Nada de Google Fonts: ele travava o
+  primeiro desenho da página por ~1 s.
+- **Imagens responsivas:** cada tela do jogo tem uma versão menor para o celular (`win_*-640`, `tab_*-480`, `and_*-270`),
+  e também o título (`titulo-640`) e a capa do vídeo (`video_capa-480`), escolhidas pelo `srcset`. Ao trocar uma tela,
+  regerar a versão menor também. O título carrega com `fetchpriority="high"` (é o maior elemento da abertura).
+- **Ícones:** todas as páginas usam os de `img/` (sem cópias em `/android` e `/windows`). Os PNG já estão no menor tamanho
+  sem perda; reduzir para paleta deixou o logo granulado, então não fazer.
+- **SEO:** a inicial tem `twitter:card` e dados estruturados (organização, site e os dois apps, grátis, com os links das
+  lojas). Sem nota/avaliação nos dados estruturados: o Google só aceita nota real.
+  `/android` e `/windows` são `noindex` (abrem a loja sozinhas; servem para anúncios e links) e ficam **fora** do `sitemap.xml`.
+- **Medir:** Lighthouse (`npx lighthouse`). Neste PC o Kaspersky injeta um script em toda página; medir com
+  `--blocked-url-patterns="*kaspersky-labs.com*"`. O `/android` no perfil de celular abre o Google Play sozinho, então
+  medir com `--preset=desktop`.
+
 ## Prévias de link (WhatsApp etc.)
 
 Imagens 1200×630 em `img/`: `og.jpg` (inicial e termos), `og-android.jpg`, `og-windows.jpg`.

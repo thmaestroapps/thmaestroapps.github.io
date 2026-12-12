@@ -13,14 +13,26 @@
 <meta property="og:description" content="Mais de 270 perguntas bíblicas, apresentador animado e ajuda dos seminaristas. No Android e no Windows.">
 <meta property="og:url" content="https://thyghu.github.io/">
 <meta property="og:image" content="https://thyghu.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Show do Galardão, o quiz bíblico da TH Maestro Apps">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://thyghu.github.io/#org","name":"TH Maestro Apps","url":"https://thyghu.github.io/","logo":"https://thyghu.github.io/img/favicon-192.png","email":"thmaestroapps@gmail.com"},
+ {"@type":"WebSite","@id":"https://thyghu.github.io/#site","name":"Show do Galardão","url":"https://thyghu.github.io/","inLanguage":"pt-BR","publisher":{"@id":"https://thyghu.github.io/#org"}},
+ {"@type":"MobileApplication","name":"Show do Galardão","operatingSystem":"Android","applicationCategory":"GameApplication","inLanguage":"pt-BR","description":"Jogo de perguntas e respostas bíblicas com mais de 270 perguntas, apresentador animado e ajuda dos seminaristas. 100% gratuito e sem anúncios.","image":"https://thyghu.github.io/img/og-android.jpg","url":"https://play.google.com/store/apps/details?id=site.galardao","installUrl":"https://play.google.com/store/apps/details?id=site.galardao","author":{"@id":"https://thyghu.github.io/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}},
+ {"@type":"SoftwareApplication","name":"Show do Galardão","operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","inLanguage":"pt-BR","description":"Jogo de perguntas e respostas bíblicas para o computador, com ranking dos 10 melhores e ótimo no telão. 100% gratuito e sem anúncios.","image":"https://thyghu.github.io/img/og-windows.jpg","url":"https://apps.microsoft.com/detail/9P8R4P1W55QB","installUrl":"https://apps.microsoft.com/detail/9P8R4P1W55QB","author":{"@id":"https://thyghu.github.io/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}
+]}
+</script>
 <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
 <link rel="icon" type="image/png" sizes="96x96" href="img/favicon-96.png">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
 <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Roboto";font-style:normal;font-weight:400 900;font-display:swap;src:url(/fonts/roboto-latin.woff2) format("woff2")}</style>
 <link rel="stylesheet" href="css/site.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -35,7 +47,7 @@
 
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="./"><img src="img/logo_thmaestro.webp" alt="" width="40" height="40">TH Maestro Apps</a>
+    <a class="brand" href="./"><img src="img/logo_thmaestro-128.webp" alt="" width="40" height="40">TH Maestro Apps</a>
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">☰</button>
     <ul class="menu" id="menu">
       <li><a href="#topo">Início</a></li>
@@ -50,7 +62,7 @@
   <!-- ===== Abertura ===== -->
   <section class="hero">
     <div class="wrap">
-      <img class="title" src="img/titulo.webp" alt="Show do Galardão" width="900" height="239">
+      <img class="title" fetchpriority="high" src="img/titulo.webp" srcset="img/titulo-640.webp 640w, img/titulo.webp 900w" sizes="min(88vw, 560px)" alt="Show do Galardão" width="900" height="239">
       <div class="host" role="img" aria-label="Galardino, o apresentador"></div>
       <h1>Um jogo de perguntas e respostas bíblicas bem humorado</h1>
       <p>Tem pergunta do tipo “Qual o maior livro da Bíblia?”, mas também tem aquelas do tipo “Quem construiu a arca de Noé?”. Será que você sabe responder todas?</p>
@@ -107,7 +119,7 @@
       <p class="sec-lead reveal">Conheça o Show do Galardão em ação.</p>
       <div class="panel video reveal zoom">
         <button type="button" id="videoBtn" data-id="nG0oUyiCdD8" aria-label="Assistir ao vídeo do Show do Galardão">
-          <img src="img/video_capa.webp" alt="" width="960" height="540" loading="lazy">
+          <img src="img/video_capa.webp" srcset="img/video_capa-480.webp 480w, img/video_capa.webp 960w" sizes="(max-width:900px) 92vw, 860px" alt="" width="960" height="540" loading="lazy">
           <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#14123a" d="M8 5v14l11-7z"/></svg></span>
         </button>
       </div>
@@ -125,8 +137,8 @@
           <span class="tag">Celular e tablet</span><span class="carimbo-card" role="img" aria-label="Grátis e sem anúncios"><b>GRÁTIS</b><span>SEM<br>ANÚNCIOS</span></span>
           <h3>Android</h3>
           <figure class="devices combo">
-            <div class="tablet"><div class="tela slides" aria-label="Telas do jogo no tablet" role="img"><figure class="slide on"><img src="img/tab_menu.webp" alt="Tela inicial no tablet" width="800" height="500"></figure><figure class="slide"><img src="img/tab_rodada.webp" alt="Início de rodada no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_pergunta.webp" alt="Pergunta no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_seminaristas.webp" alt="Seminaristas no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_cartas.webp" alt="Cartas no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_acertou.webp" alt="Resposta certa no tablet" width="800" height="500" loading="lazy"></figure></div></div>
-            <div class="celular"><div class="tela slides" aria-label="Telas do jogo no celular" role="img"><figure class="slide on"><img src="img/and_menu.webp" alt="Tela inicial no celular" width="540" height="960"></figure><figure class="slide"><img src="img/and_rodada.webp" alt="Início de rodada no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_pergunta.webp" alt="Pergunta no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_seminaristas.webp" alt="Seminaristas no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_plateia.webp" alt="Plateia no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_cartas.webp" alt="Cartas no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_acertou.webp" alt="Resposta certa no celular" width="540" height="960" loading="lazy"></figure></div></div>
+            <div class="tablet"><div class="tela slides" aria-label="Telas do jogo no tablet" role="img"><figure class="slide on"><img src="img/tab_menu.webp" srcset="img/tab_menu-480.webp 480w, img/tab_menu.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Tela inicial no tablet" width="800" height="500"></figure><figure class="slide"><img src="img/tab_rodada.webp" srcset="img/tab_rodada-480.webp 480w, img/tab_rodada.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Início de rodada no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_pergunta.webp" srcset="img/tab_pergunta-480.webp 480w, img/tab_pergunta.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Pergunta no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_seminaristas.webp" srcset="img/tab_seminaristas-480.webp 480w, img/tab_seminaristas.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Seminaristas no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_cartas.webp" srcset="img/tab_cartas-480.webp 480w, img/tab_cartas.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Cartas no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_acertou.webp" srcset="img/tab_acertou-480.webp 480w, img/tab_acertou.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Resposta certa no tablet" width="800" height="500" loading="lazy"></figure></div></div>
+            <div class="celular"><div class="tela slides" aria-label="Telas do jogo no celular" role="img"><figure class="slide on"><img src="img/and_menu.webp" srcset="img/and_menu-270.webp 270w, img/and_menu.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Tela inicial no celular" width="540" height="960"></figure><figure class="slide"><img src="img/and_rodada.webp" srcset="img/and_rodada-270.webp 270w, img/and_rodada.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Início de rodada no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_pergunta.webp" srcset="img/and_pergunta-270.webp 270w, img/and_pergunta.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Pergunta no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_seminaristas.webp" srcset="img/and_seminaristas-270.webp 270w, img/and_seminaristas.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Seminaristas no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_plateia.webp" srcset="img/and_plateia-270.webp 270w, img/and_plateia.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Plateia no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_cartas.webp" srcset="img/and_cartas-270.webp 270w, img/and_cartas.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Cartas no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_acertou.webp" srcset="img/and_acertou-270.webp 270w, img/and_acertou.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Resposta certa no celular" width="540" height="960" loading="lazy"></figure></div></div>
           </figure>
           <ul>
             <li>Instalado pelo Google Play</li>
@@ -141,7 +153,7 @@
           <span class="tag">Computador</span><span class="carimbo-card" role="img" aria-label="Grátis e sem anúncios"><b>GRÁTIS</b><span>SEM<br>ANÚNCIOS</span></span>
           <h3>Windows 10 e 11</h3>
           <figure class="devices">
-            <div class="monitor"><div class="tela slides" aria-label="Telas do jogo no Windows" role="img"><figure class="slide on"><img src="img/win_menu.webp" alt="Tela inicial do Show do Galardão no Windows" width="1280" height="720"></figure><figure class="slide"><img src="img/win_pergunta.webp" alt="Uma pergunta no Windows" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_seminaristas.webp" alt="Os seminaristas ajudando" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_plateia.webp" alt="A plateia votando ao vivo" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_cartas.webp" alt="Ajuda das cartas" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_revelacao.webp" alt="Revelação da resposta certa" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_ranking.webp" alt="Ranking dos melhores resultados" width="1280" height="720" loading="lazy"></figure></div></div>
+            <div class="monitor"><div class="tela slides" aria-label="Telas do jogo no Windows" role="img"><figure class="slide on"><img src="img/win_menu.webp" srcset="img/win_menu-640.webp 640w, img/win_menu.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Tela inicial do Show do Galardão no Windows" width="1280" height="720"></figure><figure class="slide"><img src="img/win_pergunta.webp" srcset="img/win_pergunta-640.webp 640w, img/win_pergunta.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Uma pergunta no Windows" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_seminaristas.webp" srcset="img/win_seminaristas-640.webp 640w, img/win_seminaristas.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Os seminaristas ajudando" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_plateia.webp" srcset="img/win_plateia-640.webp 640w, img/win_plateia.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="A plateia votando ao vivo" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_cartas.webp" srcset="img/win_cartas-640.webp 640w, img/win_cartas.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Ajuda das cartas" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_revelacao.webp" srcset="img/win_revelacao-640.webp 640w, img/win_revelacao.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Revelação da resposta certa" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_ranking.webp" srcset="img/win_ranking-640.webp 640w, img/win_ranking.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Ranking dos melhores resultados" width="1280" height="720" loading="lazy"></figure></div></div>
           </figure>
           <ul>
             <li>Instalado pela Microsoft Store</li>
