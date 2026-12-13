@@ -1,6 +1,12 @@
-# thyghu.github.io — site do Show do Galardão (TH Maestro Apps)
+# thmaestroapps.github.io — site do Show do Galardão (TH Maestro Apps)
 
 Site estático publicado pelo GitHub Pages direto da branch `main` (cada push vai ao ar em ~1 minuto).
+
+## Endereço
+
+- Site oficial: `https://thmaestroapps.github.io` (organização `thmaestroapps`, desde 12/12/2026).
+- O endereço antigo `https://thyghu.github.io` (repositório `thyghu/thyghu.github.io`) fica no ar durante a migração e depois vira só redirecionamento, mantendo caminho, `?cid=` e `#`. **Nunca apagar** aquele repositório nem renomear a conta `thyghu`: links de vídeos, posts e apps instalados dependem dele.
+- O contador de visitas continua sendo a conta `thyghu.goatcounter.com` (é só o nome da conta no GoatCounter).
 
 ## Páginas
 

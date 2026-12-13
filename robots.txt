@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thyghu.github.io/sitemap.xml
+Sitemap: https://thmaestroapps.github.io/sitemap.xml
