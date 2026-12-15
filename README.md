@@ -5,7 +5,7 @@ Site estático publicado pelo GitHub Pages direto da branch `main` (cada push va
 ## Endereço
 
 - Site oficial: `https://thmaestroapps.github.io` (organização `thmaestroapps`, desde 12/12/2026).
-- O endereço antigo `https://thyghu.github.io` (repositório `thyghu/thyghu.github.io`) fica no ar durante a migração e depois vira só redirecionamento, mantendo caminho, `?cid=` e `#`. **Nunca apagar** aquele repositório nem renomear a conta `thyghu`: links de vídeos, posts e apps instalados dependem dele.
+- O endereço antigo `https://thyghu.github.io` foi desativado em 15/12/2026, sem redirecionamento. Lojas, vídeos, redes e o app Android (a partir da 2.2.8) já apontam para o endereço novo.
 - O contador de visitas continua sendo a conta `thyghu.goatcounter.com` (é só o nome da conta no GoatCounter).
 
 ## Páginas
