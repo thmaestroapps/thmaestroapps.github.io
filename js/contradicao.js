@@ -21,7 +21,7 @@
   function desenho(){
     var x=45, y=0, d='M'+x+' 0';
     while(y<100){ y+=8+Math.random()*12; x=Math.max(8,Math.min(82,x+(Math.random()*36-18))); d+=' L'+x.toFixed(0)+' '+Math.min(100,y).toFixed(0); }
-    return '<svg viewBox="0 0 90 100" preserveAspectRatio="none" aria-hidden="true"><path d="'+d+'" fill="none" stroke="#f4f6ff" stroke-width="2.6" stroke-linejoin="bevel"/></svg>';
+    return '<svg viewBox="0 0 90 100" preserveAspectRatio="none" aria-hidden="true"><path d="'+d+'" fill="none" stroke="rgba(170,180,255,.35)" stroke-width="9"/><path d="'+d+'" fill="none" stroke="#f4f6ff" stroke-width="2.6" stroke-linejoin="bevel"/></svg>';
   }
   function cai(){
     if(!document.hidden){

@@ -79,9 +79,23 @@ prints do Contradição em `img/contradicao/` (gerados dos prints de loja do rep
   `--blocked-url-patterns="*kaspersky-labs.com*"`. O `/android` no perfil de celular abre o Google Play sozinho, então
   medir com `--preset=desktop`.
 
+## Temas (16/12/2026)
+
+- **Inicial (TH Maestro Apps):** tema próprio, tirado do logo do maestro: palco preto e dourado, cortinas vinho nas
+  laterais, holofote que balança, pauta musical que se desenha e ondula, notas subindo (`js/home.js`) e o rastro da
+  batuta atrás do logo. Títulos em letra serifada; botões dourados foscos, sem o degrau 3D do Galardão. Nada do céu,
+  sol, grade e rosa do Galardão aqui.
+- **Show do Galardão:** o tema de sempre (céu, sol, grade, rosa e azul).
+- **Show da Contradição:** tempestade e fogo, como o menu do jogo (laranja; nada de azul do Galardão).
+- Mesmas regras de desempenho nas três: só `opacity`/`transform` animados, nenhum filtro ou desfoque animado,
+  vidro (`backdrop-filter`) fora; no toque e no modo leve os efeitos grandes param. Lighthouse local (16/12/2026),
+  celular: inicial 100, Contradição 98, Galardão 98 de desempenho; 100 de acessibilidade e SEO nas três
+  (boas práticas fica 81 só por ser `http` local).
+
 ## Prévias de link (WhatsApp etc.)
 
-Imagens 1200×630 em `img/`: `og.jpg` (inicial e termos), `og-android.jpg`, `og-windows.jpg`.
+Imagens 1200×630 em `img/`: `og-thmaestro.jpg` (inicial e termos), `og.jpg` (Show do Galardão), `og-android.jpg`,
+`og-windows.jpg`, `og-contradicao.jpg`.
 O WhatsApp guarda a prévia por um tempo; para ver uma imagem nova logo, compartilhar o link com `?v=2`.
 
 ## Como testar localmente

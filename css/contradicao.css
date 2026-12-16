@@ -6,7 +6,7 @@
 /* nuvens pesadas que andam devagar */
 .tempestade .nuvens{position:absolute; inset:0 0 40% 0}
 .tempestade .nuvens i{position:absolute; border-radius:50%; background:radial-gradient(closest-side,rgba(70,62,96,.85),rgba(50,44,70,.55) 60%,transparent);
-  filter:blur(6px); animation:nuvem 46s linear infinite}
+  animation:nuvem 46s linear infinite; will-change:transform}
 .tempestade .nuvens i:nth-child(1){width:60vw; height:34vh; left:-20vw; top:-8vh; animation-duration:52s}
 .tempestade .nuvens i:nth-child(2){width:50vw; height:28vh; left:45vw; top:-4vh; animation-duration:64s; animation-delay:-20s}
 .tempestade .nuvens i:nth-child(3){width:44vw; height:26vh; left:15vw; top:12vh; animation-duration:58s; animation-delay:-35s; opacity:.8}
@@ -23,7 +23,7 @@
 .tempestade .raio{position:absolute; inset:0; background:radial-gradient(ellipse at var(--rx,60%) 10%,rgba(235,235,255,.55),rgba(190,190,255,.12) 45%,transparent 70%); opacity:0}
 .tempestade .raio.on{animation:relampago .9s ease-out}
 .tempestade .raio svg{position:absolute; top:0; left:var(--rx,60%); width:90px; height:52vh; transform:translateX(-50%); opacity:.95;
-  filter:drop-shadow(0 0 10px #cfd6ff) drop-shadow(0 0 26px #9aa6ff)}
+}
 @keyframes relampago{0%{opacity:0}6%{opacity:1}14%{opacity:.15}22%{opacity:.9}100%{opacity:0}}
 
 /* fogo embaixo */
@@ -61,7 +61,8 @@
 .tempestade .menu .cta a{background:linear-gradient(180deg,#ff9a3c,#e0491f); color:#fff}
 .tempestade .progress{background:linear-gradient(90deg,#ffd23f,#e0491f)}
 
-.leve .tempestade .nuvens i,.leve .tempestade .fogo i{animation-duration:3s}
+.leve .tempestade .nuvens i{animation:none}
+.leve .tempestade .brasa:nth-child(n+6){display:none}
 @media (pointer:coarse){ .tempestade .nuvens i{animation:none} }
 @media (prefers-reduced-motion:reduce){
   .tempestade .nuvens i,.tempestade .fogo i,.tempestade .brasa{animation:none}
@@ -70,3 +71,12 @@
 }
 /* moldura do celular no cartão: laranja do jogo (no Galardão é rosa) */
 .tempestade .celular{box-shadow:0 0 0 2px #ff7a2f,0 0 18px rgba(255,120,40,.35),0 14px 28px rgba(0,0,0,.6)}
+/* selo grátis e carimbos nas cores do jogo (o azul era do Galardão) */
+.tempestade{--navy-1:#1c1622}
+.tempestade .selo-free{border-color:#ff8a3d; background:linear-gradient(180deg,rgba(44,32,46,.95),rgba(22,14,22,.97));
+  box-shadow:0 0 0 6px rgba(255,120,40,.14),0 0 28px rgba(255,120,40,.3),0 12px 30px rgba(0,0,0,.45)}
+.tempestade .selo-free .duas{color:#ffd2a8}
+.tempestade .selo-free .duas{border-left-color:rgba(255,140,60,.4)}
+.tempestade .feature{border-color:rgba(255,150,60,.75)}
+.tempestade .feature h3{color:#ffd27a}
+.tempestade .sec-title{background-image:linear-gradient(100deg,#ffb347 0%,#ffb347 40%,#fff1c9 50%,#ffb347 60%,#ffb347 100%)}
