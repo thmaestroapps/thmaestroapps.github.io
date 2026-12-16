@@ -176,6 +176,7 @@
   // Celular, telas baixas e quem reduz animações ficam com a rolagem normal.
   // [seletor, atraso (s), {dx, dy, ds}] — dx/dy/ds: de onde a peça vem (deslocamento e escala)
   var CENAS={
+    '#apps':[['.sec-title',0],['.sec-lead',.15]],
     '.hero':[['.title',0,{dy:'-30px',ds:'-.08'}],['.host',.2,{dy:'20px',ds:'.2'}],['h1',.4],['h1 + p',.55],['.ctas',.7],['.selo-free',.8,{ds:'.25'}],['.chips',.95]],
     '#jogo':[['.sec-title',0],['.sec-lead',.15]],
     '#video':[['.sec-title',0],['.sec-lead',.15],['.video',.3,{dy:'40px',ds:'.12'}],['.video-note',.8]],
@@ -184,6 +185,7 @@
   };
   var cenasOn=false, cenas=[], cab=64, temCenas=!!document.querySelector('main > section.hero');
   [].forEach.call(document.querySelectorAll('#jogo .feature'),function(el,i){ CENAS['#jogo'].push([el,.3+i*.12,{dy:'36px',ds:'.05'}]); });
+  [].forEach.call(document.querySelectorAll('#apps .app-card'),function(el,i){ CENAS['#apps'].push([el,.3+i*.15,{dy:'50px',ds:'.08'}]); });
   function montarCenas(ligar){
     Object.keys(CENAS).forEach(function(sel){
       var sec=document.querySelector(sel); if(!sec) return;

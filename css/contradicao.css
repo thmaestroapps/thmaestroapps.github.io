@@ -1,0 +1,72 @@
+/* Show da Contradição: tempestade em cima e fogo embaixo, como no menu do jogo (16/12/2026) */
+.tempestade{--gold:#f5c542; --panel:linear-gradient(180deg,rgba(38,32,52,.93),rgba(18,14,24,.96)); background:#14111c}
+.tempestade .sky{background:linear-gradient(180deg,#0e0c15 0%,#1c1828 38%,#2a2032 62%,#3a1e1c 82%,#5a2412 100%)}
+.tempestade .sky::before{display:none}
+
+/* nuvens pesadas que andam devagar */
+.tempestade .nuvens{position:absolute; inset:0 0 40% 0}
+.tempestade .nuvens i{position:absolute; border-radius:50%; background:radial-gradient(closest-side,rgba(70,62,96,.85),rgba(50,44,70,.55) 60%,transparent);
+  filter:blur(6px); animation:nuvem 46s linear infinite}
+.tempestade .nuvens i:nth-child(1){width:60vw; height:34vh; left:-20vw; top:-8vh; animation-duration:52s}
+.tempestade .nuvens i:nth-child(2){width:50vw; height:28vh; left:45vw; top:-4vh; animation-duration:64s; animation-delay:-20s}
+.tempestade .nuvens i:nth-child(3){width:44vw; height:26vh; left:15vw; top:12vh; animation-duration:58s; animation-delay:-35s; opacity:.8}
+.tempestade .nuvens i:nth-child(4){width:38vw; height:22vh; left:70vw; top:16vh; animation-duration:70s; animation-delay:-10s; opacity:.7}
+.tempestade .nuvens i:nth-child(5){width:56vw; height:30vh; left:-10vw; top:24vh; animation-duration:80s; animation-delay:-50s; opacity:.55}
+@keyframes nuvem{0%{transform:translateX(-12vw)}50%{transform:translateX(12vw)}100%{transform:translateX(-12vw)}}
+
+/* facho de luz do palco */
+.tempestade .facho{position:absolute; left:50%; top:-10vh; width:min(70vw,620px); height:95vh; transform:translateX(-50%);
+  background:linear-gradient(180deg,rgba(255,240,200,.10),rgba(255,240,200,.03) 70%,transparent);
+  clip-path:polygon(38% 0,62% 0,100% 100%,0 100%)}
+
+/* relâmpago: a tela clareia de repente (o momento é sorteado pelo js/contradicao.js) */
+.tempestade .raio{position:absolute; inset:0; background:radial-gradient(ellipse at var(--rx,60%) 10%,rgba(235,235,255,.55),rgba(190,190,255,.12) 45%,transparent 70%); opacity:0}
+.tempestade .raio.on{animation:relampago .9s ease-out}
+.tempestade .raio svg{position:absolute; top:0; left:var(--rx,60%); width:90px; height:52vh; transform:translateX(-50%); opacity:.95;
+  filter:drop-shadow(0 0 10px #cfd6ff) drop-shadow(0 0 26px #9aa6ff)}
+@keyframes relampago{0%{opacity:0}6%{opacity:1}14%{opacity:.15}22%{opacity:.9}100%{opacity:0}}
+
+/* fogo embaixo */
+.tempestade .fogo{position:absolute; left:-4%; right:-4%; bottom:-2vh; height:20vh; display:flex; align-items:flex-end; justify-content:space-between}
+.tempestade .fogo::before{content:""; position:absolute; inset:-30% 0 0 0; background:radial-gradient(ellipse at 50% 100%,rgba(255,110,30,.45),transparent 70%)}
+.tempestade .fogo i{position:relative; flex:1; height:100%; margin:0 -2%; transform-origin:50% 100%;
+  background:linear-gradient(180deg,#ffd23f 0%,#ff9a1f 35%,#e5431c 70%,#9c2412 100%);
+  clip-path:polygon(50% 0,64% 30%,80% 18%,78% 52%,100% 100%,0 100%,20% 54%,22% 20%,36% 34%);
+  animation:chama 1.6s ease-in-out infinite alternate; opacity:.92}
+.tempestade .fogo i:nth-child(odd){height:78%; animation-duration:1.25s; animation-delay:-.4s}
+.tempestade .fogo i:nth-child(3n){height:88%; animation-duration:1.9s; animation-delay:-.9s}
+@keyframes chama{0%{transform:scaleY(.86) skewX(-3deg)}50%{transform:scaleY(1.06) skewX(2deg)}100%{transform:scaleY(.94) skewX(-1deg)}}
+
+/* brasas que sobem */
+.tempestade .brasas{position:absolute; inset:0}
+.tempestade .brasa{position:absolute; bottom:8vh; width:4px; height:4px; border-radius:50%; background:#ffb347;
+  box-shadow:0 0 8px 2px rgba(255,140,40,.8); opacity:0; animation:brasa var(--t,6s) linear infinite; animation-delay:var(--a,0s)}
+@keyframes brasa{0%{opacity:0; transform:translate(0,0)}10%{opacity:1}100%{opacity:0; transform:translate(var(--x,20px),-60vh)}}
+
+/* abertura */
+.tempestade .hero .title{filter:drop-shadow(0 6px 22px rgba(255,170,40,.35))}
+.tempestade .hero .lema{margin:4px auto 0; font-style:italic; font-size:1.15rem; color:#fff; opacity:.92}
+.tempestade .hero .host{background:#231d30 url(../img/contradicao/apresentador.webp) center 8px/92% auto no-repeat;
+  border:3px solid var(--gold); box-shadow:0 0 0 6px rgba(245,197,66,.15),0 0 40px rgba(255,140,40,.35)}
+.tempestade .chips li{background:rgba(255,120,40,.12); border-color:rgba(255,150,60,.5)}
+
+/* recursos e cartão de download */
+.tempestade .feature .ico{background:rgba(255,130,40,.12); border-color:rgba(255,150,60,.55)}
+.tempestade .version.android{border-color:#ff7a2f; background:linear-gradient(180deg,rgba(52,34,50,.94),rgba(24,14,22,.96));
+  box-shadow:0 0 26px rgba(255,110,40,.25),0 14px 40px rgba(0,0,0,.45)}
+.tempestade .version.android .tag{background:#e0491f}
+.tempestade .version.android::after{box-shadow:0 0 0 4px rgba(255,120,40,.55),0 0 44px rgba(255,120,40,.5)}
+.tempestade .versions.uma{grid-template-columns:minmax(0,560px); justify-content:center}
+.tempestade .top{background:rgba(14,12,21,.95); border-bottom-color:rgba(255,140,40,.3)}
+.tempestade .menu .cta a{background:linear-gradient(180deg,#ff9a3c,#e0491f); color:#fff}
+.tempestade .progress{background:linear-gradient(90deg,#ffd23f,#e0491f)}
+
+.leve .tempestade .nuvens i,.leve .tempestade .fogo i{animation-duration:3s}
+@media (pointer:coarse){ .tempestade .nuvens i{animation:none} }
+@media (prefers-reduced-motion:reduce){
+  .tempestade .nuvens i,.tempestade .fogo i,.tempestade .brasa{animation:none}
+  .tempestade .brasa{display:none}
+  .tempestade .raio.on{animation:none}
+}
+/* moldura do celular no cartão: laranja do jogo (no Galardão é rosa) */
+.tempestade .celular{box-shadow:0 0 0 2px #ff7a2f,0 0 18px rgba(255,120,40,.35),0 14px 28px rgba(0,0,0,.6)}

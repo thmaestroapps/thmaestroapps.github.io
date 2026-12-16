@@ -1,4 +1,4 @@
-# thmaestroapps.github.io — site do Show do Galardão (TH Maestro Apps)
+# thmaestroapps.github.io — site da TH Maestro Apps
 
 Site estático publicado pelo GitHub Pages direto da branch `main` (cada push vai ao ar em ~1 minuto).
 
@@ -8,17 +8,23 @@ Site estático publicado pelo GitHub Pages direto da branch `main` (cada push va
 - O endereço antigo `https://thyghu.github.io` foi desativado em 15/12/2026, sem redirecionamento. Lojas, vídeos, redes e o app Android (a partir da 2.2.8) já apontam para o endereço novo.
 - O contador de visitas continua sendo a conta `thyghu.goatcounter.com` (é só o nome da conta no GoatCounter).
 
-## Páginas
+## Páginas (reformulado em 16/12/2026)
 
 | Caminho | O que é |
 |---|---|
-| `/` (`index.html`) | Página inicial: abertura, "Como é o Show do Galardão" (8 quadros), vídeo, "Escolha a sua versão" |
-| `/termos/` | Termos de uso e política de privacidade |
-| `/android/` | Página de download do Android (abre o Google Play) + anúncio da versão Windows |
-| `/windows/` | Página de download do Windows (abre a Microsoft Store) + QR do Android |
-| `/android-windows/` | Redireciona para `/android/` ou `/windows/` conforme o aparelho (links de anúncio) |
+| `/` (`index.html`) | Página inicial da TH Maestro Apps: apresenta os apps (Show do Galardão, Show da Contradição, Lista de Compras) |
+| `/show-do-galardao/` | Página do Show do Galardão (era a inicial): abertura, 8 quadros, vídeo, "Escolha a sua versão" |
+| `/show-do-galardao/android/` | Download do Android (abre o Google Play) + anúncio da versão Windows |
+| `/show-do-galardao/windows/` | Download do Windows (abre a Microsoft Store) + QR do Android |
+| `/show-do-galardao/android-windows/` | Manda para `android/` ou `windows/` conforme o aparelho (links de anúncio) |
+| `/show-da-contradicao/` | Página do Show da Contradição (tema tempestade e fogo; sem vídeo por enquanto; link da Play a conferir quando publicar) |
+| `/termos/` | Termos gerais da TH Maestro Apps (valem para todos os produtos, sem citar nenhum pelo nome) |
+| `/android/`, `/windows/`, `/android-windows/` | Só redirecionam para os endereços novos dentro de `/show-do-galardao/`, mantendo `?cid=` e `#` (links antigos de anúncios, vídeos e apps já instalados) |
 
-`css/site.css` e `js/site.js` servem a inicial e os termos. As páginas `/android/` e `/windows/` têm CSS e JS próprios embutidos.
+`css/site.css` e `js/site.js` servem todas as páginas com o cabeçalho comum. `css/home.css` = cartões dos apps (inicial)
+e botão laranja; `css/contradicao.css` + `js/contradicao.js` = nuvens, relâmpagos, fogo e brasas do Contradição.
+As páginas `android/` e `windows/` do Galardão têm CSS e JS próprios embutidos. Imagens dos apps em `img/apps/`,
+prints do Contradição em `img/contradicao/` (gerados dos prints de loja do repositório do jogo).
 
 ## Selo "100% gratuito" (desde 03/12/2026)
 

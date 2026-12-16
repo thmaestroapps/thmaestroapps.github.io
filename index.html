@@ -3,27 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Show do Galardão — o quiz bíblico da TH Maestro Apps</title>
-<meta name="description" content="Show do Galardão: um jogo de perguntas e respostas bíblicas bem humorado, com mais de 270 perguntas. 100% gratuito e sem anúncios, no Android e no Windows 10 e 11.">
+<title>TH Maestro Apps — apps e jogos gratuitos e sem anúncios</title>
+<meta name="description" content="Conheça os apps e jogos da TH Maestro Apps: Show do Galardão (Android e Windows), Show da Contradição e Lista de Compras. Todos 100% gratuitos e sem anúncios.">
 <link rel="canonical" href="https://thmaestroapps.github.io/">
 <meta name="theme-color" content="#0b1446">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TH Maestro Apps">
-<meta property="og:title" content="Show do Galardão — o quiz bíblico">
-<meta property="og:description" content="Mais de 270 perguntas bíblicas, apresentador animado e ajuda dos seminaristas. No Android e no Windows.">
+<meta property="og:title" content="TH Maestro Apps — apps e jogos gratuitos e sem anúncios">
+<meta property="og:description" content="Show do Galardão, Show da Contradição e Lista de Compras. Todos 100% gratuitos e sem anúncios.">
 <meta property="og:url" content="https://thmaestroapps.github.io/">
 <meta property="og:image" content="https://thmaestroapps.github.io/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Show do Galardão, o quiz bíblico da TH Maestro Apps">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Organization","@id":"https://thmaestroapps.github.io/#org","name":"TH Maestro Apps","url":"https://thmaestroapps.github.io/","logo":"https://thmaestroapps.github.io/img/favicon-192.png","email":"thmaestroapps@gmail.com"},
- {"@type":"WebSite","@id":"https://thmaestroapps.github.io/#site","name":"Show do Galardão","url":"https://thmaestroapps.github.io/","inLanguage":"pt-BR","publisher":{"@id":"https://thmaestroapps.github.io/#org"}},
- {"@type":"MobileApplication","name":"Show do Galardão","operatingSystem":"Android","applicationCategory":"GameApplication","inLanguage":"pt-BR","description":"Jogo de perguntas e respostas bíblicas com mais de 270 perguntas, apresentador animado e ajuda dos seminaristas. 100% gratuito e sem anúncios.","image":"https://thmaestroapps.github.io/img/og-android.jpg","url":"https://play.google.com/store/apps/details?id=site.galardao","installUrl":"https://play.google.com/store/apps/details?id=site.galardao","author":{"@id":"https://thmaestroapps.github.io/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}},
- {"@type":"SoftwareApplication","name":"Show do Galardão","operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","inLanguage":"pt-BR","description":"Jogo de perguntas e respostas bíblicas para o computador, com ranking dos 10 melhores e ótimo no telão. 100% gratuito e sem anúncios.","image":"https://thmaestroapps.github.io/img/og-windows.jpg","url":"https://apps.microsoft.com/detail/9P8R4P1W55QB","installUrl":"https://apps.microsoft.com/detail/9P8R4P1W55QB","author":{"@id":"https://thmaestroapps.github.io/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}
+ {"@type":"WebSite","@id":"https://thmaestroapps.github.io/#site","name":"TH Maestro Apps","url":"https://thmaestroapps.github.io/","inLanguage":"pt-BR","publisher":{"@id":"https://thmaestroapps.github.io/#org"}}
 ]}
 </script>
 <link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
@@ -34,9 +31,10 @@
 <link rel="preload" href="/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:"Roboto";font-style:normal;font-weight:400 900;font-display:swap;src:url(/fonts/roboto-latin.woff2) format("woff2")}</style>
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/home.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body id="topo">
+<body id="topo" class="home">
 <div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="sky" aria-hidden="true">
@@ -51,9 +49,9 @@
     <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">☰</button>
     <ul class="menu" id="menu">
       <li><a href="#topo">Início</a></li>
-      <li><a href="#jogo">O jogo</a></li>
-      <li><a href="#video">Vídeo</a></li>
-      <li class="cta"><a href="#versoes">Baixar</a></li>
+      <li><a href="show-do-galardao/">Show do Galardão</a></li>
+      <li><a href="show-da-contradicao/">Show da Contradição</a></li>
+      <li class="cta"><a href="#apps">Nossos apps</a></li>
     </ul>
   </div>
 </header>
@@ -62,107 +60,58 @@
   <!-- ===== Abertura ===== -->
   <section class="hero">
     <div class="wrap">
-      <img class="title" fetchpriority="high" src="img/titulo.webp" srcset="img/titulo-640.webp 640w, img/titulo.webp 900w" sizes="min(88vw, 560px)" alt="Show do Galardão" width="900" height="239">
-      <div class="host" role="img" aria-label="Galardino, o apresentador"></div>
-      <h1>Um jogo de perguntas e respostas bíblicas bem humorado</h1>
-      <p>Tem pergunta do tipo “Qual o maior livro da Bíblia?”, mas também tem aquelas do tipo “Quem construiu a arca de Noé?”. Será que você sabe responder todas?</p>
+      <img class="title logo-dev" fetchpriority="high" src="img/logo_thmaestro.webp" alt="TH Maestro Apps" width="256" height="256">
+      <h1>Apps e jogos feitos com carinho, para usar sem preocupação</h1>
+      <p>Jogos bíblicos com muito humor e um app para organizar as compras do mês. Tudo de graça, sem anúncios e sem coletar os seus dados.</p>
       <div class="ctas">
-        <a class="btn" href="windows/?cid=site">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="9.5" height="9.5" fill="#f25022"/><rect x="12.5" y="2" width="9.5" height="9.5" fill="#7fba00"/><rect x="2" y="12.5" width="9.5" height="9.5" fill="#00a4ef"/><rect x="12.5" y="12.5" width="9.5" height="9.5" fill="#ffb900"/></svg>
-          Baixar para Windows
-        </a>
-        <a class="btn alt" href="android/?cid=site">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#3ddc84" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.08c-1.77 0-3.43.39-4.92 1.06L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
-          Baixar para Android
-        </a>
+        <a class="btn" href="#apps">Conhecer os apps</a>
       </div>
-      <div class="selo-free" role="note" aria-label="No Android e no Windows: 100% gratuito, livre de anúncios, sem compras no jogo e joga sem internet">
+      <div class="selo-free" role="note" aria-label="Em todos os apps: 100% gratuito, livre de anúncios, sem compras e sem coleta de dados">
         <div class="carimbo" aria-hidden="true"><b>100%</b><span>GRATUITO</span></div>
         <ul>
           <li><i aria-hidden="true">✓</i>Livre de anúncios</li>
-          <li><i aria-hidden="true">✓</i>Sem compras no jogo</li>
-          <li><i aria-hidden="true">✓</i>Joga sem internet</li>
+          <li><i aria-hidden="true">✓</i>Sem compras no app</li>
+          <li><i aria-hidden="true">✓</i>Seus dados ficam com você</li>
         </ul>
-        <p class="duas">No Android e no Windows</p>
+        <p class="duas">Em todos os apps</p>
       </div>
-      <ul class="chips" aria-label="Destaques">
-        <li>+ de 270 perguntas</li>
-        <li>100% narrado</li>
-        <li>Sem login nem cadastro</li>
-        <li>Para toda a família</li>
-      </ul>
     </div>
   </section>
 
-  <!-- ===== O jogo ===== -->
-  <section id="jogo">
+  <!-- ===== Apps ===== -->
+  <section id="apps">
     <div class="wrap">
-      <h2 class="sec-title">Como é o Show do Galardão</h2>
-      <p class="sec-lead reveal">Responda, use as ajudas e chegue até a última pergunta, com muito suspense e diversão.</p>
-      <ul class="features">
-        <li class="panel feature reveal"><div class="ico" aria-hidden="true">📖</div><h3>Mais de 270 perguntas</h3><p>Todas com referências bíblicas, das mais fáceis às mais desafiadoras.</p></li>
-        <li class="panel feature reveal"><div class="ico" aria-hidden="true">🎤</div><h3>Apresentador animado</h3><p>Um apresentador virtual super animado conduz cada rodada.</p></li>
-        <li class="panel feature reveal"><div class="ico" aria-hidden="true">🎓</div><h3>Seminaristas ajudam</h3><p>Tá na dúvida? Os seminaristas, as cartas e a plateia te ajudam.</p></li>
-        <li class="panel feature reveal"><div class="ico" aria-hidden="true">🎵</div><h3>Trilha empolgante</h3><p>Trilha sonora com muito desafio e suspense.</p></li>
-        <li class="panel feature reveal"><div class="ico" aria-hidden="true">♿</div><h3>Acessível e 100% narrado</h3><p>Todo o jogo é narrado em voz, do começo ao fim, com interface amigável e aprimorada para acessibilidade.</p></li>
-        <li class="panel feature reveal"><div class="ico" aria-hidden="true">📶</div><h3>Com ou sem internet</h3><p>Jogue quando quiser, sem precisar de login ou cadastro.</p></li>
-        <li class="panel feature reveal"><div class="ico" aria-hidden="true">🏆</div><h3>Rumo ao milhão</h3><p>Cada pergunta vale mais que a anterior. Seu recorde fica salvo para você tentar bater.</p></li>
-        <li class="panel feature reveal"><div class="ico" aria-hidden="true">👨‍👩‍👧</div><h3>Diversão em grupo</h3><p>No Windows, jogue no telão com a família, a igreja ou a escola, com ranking dos melhores.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ===== Vídeo ===== -->
-  <section id="video">
-    <div class="wrap">
-      <h2 class="sec-title">Assista</h2>
-      <p class="sec-lead reveal">Conheça o Show do Galardão em ação.</p>
-      <div class="panel video reveal zoom">
-        <button type="button" id="videoBtn" data-id="nG0oUyiCdD8" aria-label="Assistir ao vídeo do Show do Galardão">
-          <img src="img/video_capa.webp" srcset="img/video_capa-480.webp 480w, img/video_capa.webp 960w" sizes="(max-width:900px) 92vw, 860px" alt="" width="960" height="540" loading="lazy">
-          <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#14123a" d="M8 5v14l11-7z"/></svg></span>
-        </button>
-      </div>
-      <p class="video-note">O vídeo é carregado do YouTube só quando você clicar.</p>
-    </div>
-  </section>
-
-  <!-- ===== Versões ===== -->
-  <section id="versoes">
-    <div class="wrap">
-      <h2 class="sec-title">Escolha a sua versão</h2>
-      <p class="sec-lead reveal">No celular ou no computador, o mesmo Show do Galardão: <b>100% gratuito, sem anúncios e sem precisar de internet</b>. E ele não coleta nenhum dado seu.</p>
-      <div class="versions">
-        <article class="panel version android reveal from-left">
-          <span class="tag">Celular e tablet</span><span class="carimbo-card" role="img" aria-label="Grátis e sem anúncios"><b>GRÁTIS</b><span>SEM<br>ANÚNCIOS</span></span>
-          <h3>Android</h3>
-          <figure class="devices combo">
-            <div class="tablet"><div class="tela slides" aria-label="Telas do jogo no tablet" role="img"><figure class="slide on"><img src="img/tab_menu.webp" srcset="img/tab_menu-480.webp 480w, img/tab_menu.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Tela inicial no tablet" width="800" height="500"></figure><figure class="slide"><img src="img/tab_rodada.webp" srcset="img/tab_rodada-480.webp 480w, img/tab_rodada.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Início de rodada no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_pergunta.webp" srcset="img/tab_pergunta-480.webp 480w, img/tab_pergunta.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Pergunta no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_seminaristas.webp" srcset="img/tab_seminaristas-480.webp 480w, img/tab_seminaristas.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Seminaristas no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_cartas.webp" srcset="img/tab_cartas-480.webp 480w, img/tab_cartas.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Cartas no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="img/tab_acertou.webp" srcset="img/tab_acertou-480.webp 480w, img/tab_acertou.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Resposta certa no tablet" width="800" height="500" loading="lazy"></figure></div></div>
-            <div class="celular"><div class="tela slides" aria-label="Telas do jogo no celular" role="img"><figure class="slide on"><img src="img/and_menu.webp" srcset="img/and_menu-270.webp 270w, img/and_menu.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Tela inicial no celular" width="540" height="960"></figure><figure class="slide"><img src="img/and_rodada.webp" srcset="img/and_rodada-270.webp 270w, img/and_rodada.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Início de rodada no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_pergunta.webp" srcset="img/and_pergunta-270.webp 270w, img/and_pergunta.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Pergunta no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_seminaristas.webp" srcset="img/and_seminaristas-270.webp 270w, img/and_seminaristas.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Seminaristas no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_plateia.webp" srcset="img/and_plateia-270.webp 270w, img/and_plateia.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Plateia no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_cartas.webp" srcset="img/and_cartas-270.webp 270w, img/and_cartas.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Cartas no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="img/and_acertou.webp" srcset="img/and_acertou-270.webp 270w, img/and_acertou.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Resposta certa no celular" width="540" height="960" loading="lazy"></figure></div></div>
-          </figure>
-          <ul>
-            <li>Instalado pelo Google Play</li>
-            <li>Acessível com o TalkBack, todo narrado</li>
-            <li>Seu recorde fica salvo para você tentar bater</li>
+      <h2 class="sec-title">Nossos apps</h2>
+      <p class="sec-lead reveal">Escolha um para conhecer.</p>
+      <div class="apps">
+        <article class="panel app-card galardao reveal">
+          <img class="app-ico" src="img/apps/galardao.webp" alt="" width="96" height="96" loading="lazy">
+          <h3>Show do Galardão</h3>
+          <p>O quiz bíblico bem humorado, com mais de 270 perguntas, apresentador animado e a ajuda dos seminaristas.</p>
+          <ul class="plataformas" aria-label="Disponível em">
+            <li class="and">Android: celular e tablet</li>
+            <li class="win">Windows 10 e 11</li>
           </ul>
-          <div class="actions">
-            <a class="badge" href="android/?cid=site" aria-label="Baixar no Google Play"><img src="img/selo_google_play_ptbr.webp" alt="Disponível no Google Play" class="selo-gp" width="323" height="125"></a>
-          </div>
+          <a class="btn" href="show-do-galardao/">Conhecer o jogo</a>
         </article>
-        <article class="panel version windows reveal from-right" style="--d:.12s">
-          <span class="tag">Computador</span><span class="carimbo-card" role="img" aria-label="Grátis e sem anúncios"><b>GRÁTIS</b><span>SEM<br>ANÚNCIOS</span></span>
-          <h3>Windows 10 e 11</h3>
-          <figure class="devices">
-            <div class="monitor"><div class="tela slides" aria-label="Telas do jogo no Windows" role="img"><figure class="slide on"><img src="img/win_menu.webp" srcset="img/win_menu-640.webp 640w, img/win_menu.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Tela inicial do Show do Galardão no Windows" width="1280" height="720"></figure><figure class="slide"><img src="img/win_pergunta.webp" srcset="img/win_pergunta-640.webp 640w, img/win_pergunta.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Uma pergunta no Windows" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_seminaristas.webp" srcset="img/win_seminaristas-640.webp 640w, img/win_seminaristas.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Os seminaristas ajudando" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_plateia.webp" srcset="img/win_plateia-640.webp 640w, img/win_plateia.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="A plateia votando ao vivo" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_cartas.webp" srcset="img/win_cartas-640.webp 640w, img/win_cartas.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Ajuda das cartas" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_revelacao.webp" srcset="img/win_revelacao-640.webp 640w, img/win_revelacao.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Revelação da resposta certa" width="1280" height="720" loading="lazy"></figure><figure class="slide"><img src="img/win_ranking.webp" srcset="img/win_ranking-640.webp 640w, img/win_ranking.webp 1280w" sizes="(max-width:680px) calc(100vw - 72px), 500px" alt="Ranking dos melhores resultados" width="1280" height="720" loading="lazy"></figure></div></div>
-          </figure>
-          <ul>
-            <li>Instalado pela Microsoft Store</li>
-            <li>Ranking com os 10 melhores resultados</li>
-            <li>Ótimo no telão, para grupos, igrejas e escolas</li>
+        <article class="panel app-card contradicao reveal" style="--d:.12s">
+          <span class="novo">Novo</span>
+          <img class="app-ico" src="img/apps/contradicao.webp" alt="" width="96" height="96" loading="lazy">
+          <h3>Show da Contradição</h3>
+          <p>O quiz em que sempre tem mais de uma resposta certa. Cada uma com o seu versículo, e todas na mesma Bíblia.</p>
+          <ul class="plataformas" aria-label="Disponível em">
+            <li class="and">Android: celular e tablet</li>
           </ul>
-          <div class="actions">
-            <a class="badge" href="windows/?cid=site" aria-label="Baixar na Microsoft Store"><img src="https://get.microsoft.com/images/pt-br%20dark.svg" alt="Baixe na Microsoft Store" class="selo-ms" width="161" height="44"></a>
-          </div>
+          <a class="btn laranja" href="show-da-contradicao/">Conhecer o jogo</a>
+        </article>
+        <article class="panel app-card lista reveal" style="--d:.24s">
+          <img class="app-ico" src="img/apps/lista.webp" alt="" width="96" height="96" loading="lazy">
+          <h3>Lista de Compras</h3>
+          <p>Anote os itens com quantidade e preço e acompanhe o total enquanto enche o carrinho. Simples, rápido e com tema escuro.</p>
+          <ul class="plataformas" aria-label="Disponível em">
+            <li class="and">Android: celular</li>
+          </ul>
+          <a class="badge" href="https://play.google.com/store/apps/details?id=com.thmaestroapps.listadecompras" aria-label="Baixar a Lista de Compras no Google Play" data-goatcounter-click="clique-play-lista" data-goatcounter-title="Home: Lista de Compras no Google Play"><img src="img/selo_google_play_ptbr.webp" alt="Disponível no Google Play" class="selo-gp" width="323" height="125" loading="lazy"></a>
         </article>
       </div>
     </div>
@@ -172,7 +121,8 @@
 <footer>
   <nav aria-label="Rodapé">
     <a href="./">Início</a>
-    <a href="#versoes">Baixar</a>
+    <a href="show-do-galardao/">Show do Galardão</a>
+    <a href="show-da-contradicao/">Show da Contradição</a>
     <a href="termos/">Termos de uso e privacidade</a>
     <a href="mailto:thmaestroapps@gmail.com">Contato</a>
   </nav>
@@ -180,8 +130,7 @@
   <p class="legal">Google Play e o logotipo do Google Play são marcas registradas da Google LLC. Microsoft Store e o logotipo da Microsoft são marcas registradas do grupo de empresas Microsoft.</p>
 </footer>
 
-<!-- Contador de visitas (GoatCounter, sem cookies). Com ?cid= na URL, conta a visita separada por campanha
-     (sem isso o GoatCounter usaria o endereço canônico "/" e perderia o cid) -->
+<!-- Contador de visitas (GoatCounter, sem cookies); com ?cid= na URL, conta a visita separada por campanha -->
 <script>
   (function(){
     var c=(new URLSearchParams(location.search).get('cid')||'').replace(/[^\w-]/g,'').slice(0,40);
