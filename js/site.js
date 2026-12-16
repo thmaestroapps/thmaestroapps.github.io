@@ -177,7 +177,7 @@
   // [seletor, atraso (s), {dx, dy, ds}] — dx/dy/ds: de onde a peça vem (deslocamento e escala)
   var CENAS={
     '#apps':[['.sec-title',0],['.sec-lead',.15]],
-    '.hero':[['.title',0,{dy:'-30px',ds:'-.08'}],['.host',.2,{dy:'20px',ds:'.2'}],['h1',.4],['h1 + p',.55],['.ctas',.7],['.selo-free',.8,{ds:'.25'}],['.chips',.95]],
+    '.hero':[['.title',0,{dy:'-30px',ds:'-.08'}],['.host',.2,{dy:'20px',ds:'.2'}],['h1',.4],['h1 + p',.55],['.ctas',.7],['.selo-free',.8,{ds:'.25'}],['.promessas',.8,{ds:'.1'}],['.chips',.95]],
     '#jogo':[['.sec-title',0],['.sec-lead',.15]],
     '#video':[['.sec-title',0],['.sec-lead',.15],['.video',.3,{dy:'40px',ds:'.12'}],['.video-note',.8]],
     '#versoes':[['.sec-title',0],['.sec-lead',.15],['.version.android',.3,{dx:'-120px',dy:'0px'}],
