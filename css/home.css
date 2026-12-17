@@ -126,3 +126,27 @@
   .palco .pauta path{animation:none; stroke-dashoffset:0}
   .palco .nota,.home .batuta{display:none}
 }
+
+/* ===== Termos no tema da TH Maestro Apps (17/12/2026): os termos valem para todos os apps, não só o Galardão =====
+   Papel escuro do palco, letra clara e títulos dourados em serifa; o contraste fica alto para ler o texto longo. */
+.termos main{position:relative; z-index:1}
+.home .doc{color:#ebe5d6; background:linear-gradient(180deg,rgba(24,23,28,.95),rgba(14,13,17,.97));
+  border:1px solid rgba(216,178,90,.45); border-radius:20px; box-shadow:0 24px 60px rgba(0,0,0,.65)}
+.home .doc::before{content:""; position:absolute; left:0; right:0; top:0; height:3px; border-radius:20px 20px 0 0;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.home .doc .doc-title{color:var(--gold-soft); font-family:"Georgia","Times New Roman",serif; font-weight:700; letter-spacing:.6px}
+.home .doc .doc-date{color:var(--muted)}
+.home .doc h2{color:var(--gold-soft); font-family:"Georgia","Times New Roman",serif; font-weight:700;
+  border-left:4px solid var(--gold); background:linear-gradient(90deg,rgba(216,178,90,.14),transparent 70%)}
+.home .doc h3,.home .doc h4{color:var(--gold)}
+.home .doc a{color:var(--gold-soft)} .home .doc a:hover{color:#fff3d0}
+.home .doc p.item{border-left-color:var(--gold-2); background:rgba(216,178,90,.06)}
+.home .toc{border:1px solid rgba(216,178,90,.35); background:var(--panel)}
+.home .toc h2{color:var(--gold-soft); font-family:"Georgia","Times New Roman",serif; font-weight:700}
+.home .toc a{color:#e9e3d4} .home .toc a:hover{color:var(--gold-soft)}
+.home .to-top{background:linear-gradient(180deg,#f0d690,var(--gold) 55%,var(--gold-2)); color:#141210; border:1px solid #f4e2b0}
+/* índice: com o link em bloco, o número fica na primeira linha quando o título quebra (antes ficava embaixo, no celular) */
+.home .toc a{display:block; width:fit-content}
+/* menu do celular no preto e dourado do palco (era o azul do Galardão) */
+@media (max-width:760px){ .home .menu{background:rgba(12,11,15,.97); border-bottom:1px solid rgba(216,178,90,.3)} }
+.home .menu a.ativo{color:var(--gold-soft); background:rgba(216,178,90,.14); box-shadow:inset 0 -2px 0 var(--gold)}

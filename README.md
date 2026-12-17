@@ -21,7 +21,7 @@ Site estático publicado pelo GitHub Pages direto da branch `main` (cada push va
 | `/termos/` | Termos gerais da TH Maestro Apps (valem para todos os produtos, sem citar nenhum pelo nome) |
 | `/android/`, `/windows/`, `/android-windows/` | Só redirecionam para os endereços novos dentro de `/show-do-galardao/`, mantendo `?cid=` e `#` (links antigos de anúncios, vídeos e apps já instalados) |
 
-`css/site.css` e `js/site.js` servem todas as páginas com o cabeçalho comum. `css/home.css` = cartões dos apps (inicial)
+`css/site.css` e `js/site.js` servem todas as páginas com o cabeçalho comum. `css/home.css` + `js/home.js` = tema da TH Maestro Apps (palco preto e dourado, notas), usado na inicial e nos termos (desde 17/12/2026), e cartões dos apps
 e botão laranja; `css/contradicao.css` + `js/contradicao.js` = nuvens, relâmpagos, fogo e brasas do Contradição.
 As páginas `android/` e `windows/` do Galardão têm CSS e JS próprios embutidos. Imagens dos apps em `img/apps/`,
 prints do Contradição em `img/contradicao/` (gerados dos prints de loja do repositório do jogo).
