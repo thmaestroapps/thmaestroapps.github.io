@@ -28,9 +28,6 @@
   letter-spacing:1px; text-transform:uppercase; color:#fff; background:linear-gradient(180deg,#ff8a3d,#d9381e);
   box-shadow:0 4px 14px rgba(255,90,30,.5); animation:novoPulsa 2.4s ease-in-out infinite}
 @keyframes novoPulsa{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
-.btn.laranja{background:linear-gradient(180deg,#ff9a3c,#e0491f); color:#fff; border-color:#ffd2a8; box-shadow:0 6px 0 #8a2a10,0 10px 24px rgba(0,0,0,.35)}
-.btn.laranja:hover{box-shadow:0 9px 0 #8a2a10,0 16px 30px rgba(0,0,0,.4),0 0 22px rgba(255,120,40,.45)}
-.btn.laranja:active{box-shadow:0 2px 0 #8a2a10,0 6px 14px rgba(0,0,0,.35)}
 @media (hover:hover){
   .js .app-card.in:hover{transform:translateY(-8px); box-shadow:0 24px 48px rgba(0,0,0,.55),0 0 0 2px rgba(245,197,66,.4)}
   .app-card:hover .app-ico{transform:rotate(-6deg) scale(1.08)}
@@ -49,11 +46,12 @@
   background:conic-gradient(from 180deg at 50% 0%,transparent 160deg,rgba(255,226,160,.10) 172deg,rgba(255,236,190,.16) 180deg,rgba(255,226,160,.10) 188deg,transparent 200deg);
   animation:holofote 14s ease-in-out infinite; transform-origin:50% 0; will-change:transform}
 @keyframes holofote{0%,100%{transform:translateX(-50%) rotate(-7deg)}50%{transform:translateX(-50%) rotate(7deg)}}
-.palco .pauta{position:absolute; left:-5%; width:110%; top:42vh; height:30vh; opacity:.32}
+.palco .pauta{position:absolute; left:-5%; width:110%; top:42vh; height:30vh; opacity:.32;
+  animation:pautaOnda 9s ease-in-out 3.8s infinite; will-change:transform} /* ondula o desenho inteiro: só transform, sem redesenhar as linhas (18/12/2026) */
 .palco .pauta path{fill:none; stroke:var(--gold); stroke-width:1.2; vector-effect:non-scaling-stroke;
-  stroke-dasharray:2400; stroke-dashoffset:2400; animation:pautaDesenha 3.2s ease-out forwards, pautaOnda 9s ease-in-out 3.2s infinite}
-.palco .pauta path:nth-child(2){animation-delay:.15s,3.35s} .palco .pauta path:nth-child(3){animation-delay:.3s,3.5s}
-.palco .pauta path:nth-child(4){animation-delay:.45s,3.65s} .palco .pauta path:nth-child(5){animation-delay:.6s,3.8s}
+  stroke-dasharray:2400; stroke-dashoffset:2400; animation:pautaDesenha 3.2s ease-out forwards}
+.palco .pauta path:nth-child(2){animation-delay:.15s} .palco .pauta path:nth-child(3){animation-delay:.3s}
+.palco .pauta path:nth-child(4){animation-delay:.45s} .palco .pauta path:nth-child(5){animation-delay:.6s}
 @keyframes pautaDesenha{to{stroke-dashoffset:0}}
 @keyframes pautaOnda{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
 .palco .notas{position:absolute; inset:0}
@@ -116,13 +114,15 @@
 @media (hover:hover){ .home .js .app-card.in:hover,.js .home .app-card.in:hover{transform:translateY(-8px); box-shadow:0 28px 60px rgba(0,0,0,.65),0 0 0 1px rgba(216,178,90,.5)} }
 .home footer{border-top:1px solid rgba(216,178,90,.2); background:rgba(10,10,13,.9)}
 
-@media (pointer:coarse){ .palco .holofote{animation:none} .home .batuta{display:none} .palco .pauta path{animation:pautaDesenha 3.2s ease-out forwards} }
+@media (pointer:coarse){ .palco .holofote,.palco .pauta{animation:none} .home .batuta{display:none} }
+/* abertura fora da tela (home.js põe .parada): a batuta e o logo param de animar e não gastam quadros */
+.home .hero.parada .batuta path,.home .hero.parada .logo-dev{animation-play-state:paused}
 .leve .palco .holofote{animation:none}
 /* o brilho do logo não muda de tamanho: a animação de flutuar só usa transform */
 .home .hero .logo-dev{animation:logoFlutua2 6s ease-in-out infinite}
 @keyframes logoFlutua2{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @media (prefers-reduced-motion:reduce){
-  .palco .holofote,.palco .nota,.home .batuta path{animation:none}
+  .palco .holofote,.palco .pauta,.palco .nota,.home .batuta path{animation:none}
   .palco .pauta path{animation:none; stroke-dashoffset:0}
   .palco .nota,.home .batuta{display:none}
 }

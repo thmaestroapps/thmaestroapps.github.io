@@ -202,27 +202,54 @@
       });
     });
   }
+  // As peças de uma seção que ocupam espaço (pula as escondidas, as soltas por cima, como a batuta, e entra nos grupos
+  // "display: contents", como as duas colunas da abertura quando estão empilhadas)
+  function caixas(el){
+    var out=[];
+    [].forEach.call(el.children,function(c){
+      var cs=getComputedStyle(c);
+      if(cs.display==='none'||cs.position==='absolute'||cs.position==='fixed') return;
+      if(cs.display==='contents') out=out.concat(caixas(c)); else if(c.offsetParent) out.push(c);
+    });
+    return out;
+  }
+  // Cada seção cabe inteira na área abaixo do cabeçalho e fica no MEIO dela (18/12/2026): mede o conteúdo de verdade
+  // (sem as margens que sobram em cima ou embaixo), diminui o necessário (--fit) e desloca até o centro (--centro; o --dy já é das peças que entram).
+  // Devolve o menor --fit da página.
+  var FOLGA=18, FIT_MIN=.6;
+  function encaixar(h){
+    var menor=1;
+    cenas.forEach(function(sec){
+      var wrap=sec.querySelector(':scope > .wrap'); if(!wrap) return;
+      var ks=caixas(wrap); if(!ks.length) return;
+      var topo=1e9, base=-1e9;
+      ks.forEach(function(k){ topo=Math.min(topo,k.offsetTop); base=Math.max(base,k.offsetTop+k.offsetHeight); });
+      var alto=base-topo, fit=Math.min(1,(h-cab-2*FOLGA)/alto);
+      var dy=-((topo+base)/2-wrap.offsetHeight/2)*fit;
+      wrap.style.setProperty('--fit',fit.toFixed(3));
+      wrap.style.setProperty('--centro',dy.toFixed(1)+'px');
+      menor=Math.min(menor,fit);
+    });
+    return menor;
+  }
+  function ligarCenas(quer){
+    cenasOn=quer;
+    document.documentElement.classList.toggle('cenas',quer);
+    montarCenas(quer);
+    cenas=quer?[].slice.call(document.querySelectorAll('main > section')):[];
+    if(!quer) [].forEach.call(document.querySelectorAll('main > section > .wrap'),function(w2){ w2.style.removeProperty('--fit'); w2.style.removeProperty('--centro'); });
+  }
   function decidirCenas(){
     var w=window.innerWidth, h=window.innerHeight;
-    // só na página inicial (que tem as seções); nas outras (termos) a rolagem é sempre normal
-    var quer=temCenas&&!reduz&&w>=1000&&h>=560;
-    if(quer!==cenasOn){
-      cenasOn=quer;
-      document.documentElement.classList.toggle('cenas',quer);
-      montarCenas(quer);
-      cenas=quer?[].slice.call(document.querySelectorAll('main > section')):[];
-      if(!quer) [].forEach.call(document.querySelectorAll('main > section > .wrap'),function(w2){ w2.style.removeProperty('--fit'); });
-    }
+    // só nas páginas com abertura (seções); nas outras (termos) a rolagem é sempre normal. Telas achatadas também
+    // entram (desde 18/12/2026): a abertura vai para duas colunas e cada seção se ajusta; se mesmo assim alguma ficar
+    // pequena demais (--fit abaixo de FIT_MIN), volta a rolagem normal.
+    var quer=temCenas&&!reduz&&w>=1000&&h>=500;
+    if(quer!==cenasOn) ligarCenas(quer);
     if(!cenasOn) return;
     cab=top?top.getBoundingClientRect().height:64;
     document.documentElement.style.setProperty('--cab',cab+'px');
-    // cada seção cabe inteira na tela: se o conteúdo for mais alto que o espaço, diminui um pouco (--fit)
-    cenas.forEach(function(sec){
-      var wrap=sec.querySelector(':scope > .wrap'); if(!wrap) return;
-      var kids=wrap.children; if(!kids.length) return;
-      var alto=kids[kids.length-1].offsetTop+kids[kids.length-1].offsetHeight-kids[0].offsetTop+32;
-      wrap.style.setProperty('--fit',Math.min(1,(h-cab)/alto).toFixed(3));
-    });
+    if(encaixar(h)<FIT_MIN) ligarCenas(false);
   }
   // seção "chegou" quando ocupa a maior parte da tela; some de vez quando quase saiu
   function atualizarCenas(){
@@ -266,8 +293,12 @@
     if(!dir) return;
     e.preventDefault(); if(!andando) irPara(dir);
   });
-  window.addEventListener('resize',function(){ decidirCenas(); atualizarCenas(); });
+  var esperaResize=0; // arrastar a janela dispara muitos resize: decide uma vez quando para
+  window.addEventListener('resize',function(){ clearTimeout(esperaResize); esperaResize=setTimeout(function(){ decidirCenas(); atualizarCenas(); },120); });
   decidirCenas();
+  // a fonte e as imagens chegam depois e mudam a altura do texto: mede de novo
+  window.addEventListener('load',decidirCenas);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(decidirCenas);
 
   var pedido=false; // no máximo uma checagem por quadro
   window.addEventListener('scroll',function(){ if(!pedido){ pedido=true; requestAnimationFrame(function(){ pedido=false; aoRolar(); }); } },{passive:true});

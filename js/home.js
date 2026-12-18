@@ -17,3 +17,10 @@
     box.appendChild(s);
   }
 })();
+
+// Abertura fora da tela: a batuta e o logo param (a classe .parada pausa as animações no home.css), 18/12/2026
+(function(){
+  var hero=document.querySelector('.home .hero'); if(!hero||!('IntersectionObserver' in window)) return;
+  // pelo menos 15% à vista: no modo cenas a borda de baixo dela fica escondida atrás do cabeçalho e ainda contava como visível
+  new IntersectionObserver(function(es){ hero.classList.toggle('parada',es[0].intersectionRatio<.15); },{threshold:[0,.15,.3]}).observe(hero);
+})();

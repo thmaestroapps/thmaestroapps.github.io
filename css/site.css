@@ -109,6 +109,11 @@ h1,h2,h3{line-height:1.25}
 .chips li{padding:6px 12px; border-radius:999px; font-size:.88rem; font-weight:700; color:var(--gold-soft);
   background:rgba(245,197,66,.08); border:1px solid rgba(245,197,66,.4)}
 
+/* botão laranja (Show da Contradição, na inicial e na página dele) */
+.btn.laranja{background:linear-gradient(180deg,#ff9a3c,#e0491f); color:#fff; border-color:#ffd2a8; box-shadow:0 6px 0 #8a2a10,0 10px 24px rgba(0,0,0,.35)}
+.btn.laranja:hover{box-shadow:0 9px 0 #8a2a10,0 16px 30px rgba(0,0,0,.4),0 0 22px rgba(255,120,40,.45)}
+.btn.laranja:active{box-shadow:0 2px 0 #8a2a10,0 6px 14px rgba(0,0,0,.35)}
+
 /* ===== Selo "100% gratuito" (vale para as duas versões) ===== */
 /* grade de 2 colunas (carimbo | lista) que encolhe ao conteúdo; a frase "No Android e no Windows" vira 3ª coluna
    em telas largas (formato pílula) e linha de baixo nas médias; no celular estreito, tudo em uma coluna */
@@ -404,7 +409,7 @@ html.js.cenas{scroll-snap-type:y mandatory; scroll-padding-top:var(--cab,64px)}
 .js.cenas main > section{padding:0; height:calc(100vh - var(--cab,64px)); display:flex; align-items:center;
   scroll-snap-align:start; scroll-snap-stop:always}
 .js.cenas footer{scroll-snap-align:end}
-.js.cenas main > section > .wrap{width:100%; transform:scale(var(--fit,1)); transform-origin:50% 50%}
+.js.cenas main > section > .wrap{position:relative; width:100%; transform:translateY(var(--centro,0px)) scale(var(--fit,1)); transform-origin:50% 50%}
 .js.cenas .hero .title,.js.cenas .hero .host,.js.cenas .version .devices{animation:none}
 .js.cenas .monta{opacity:0; transform:translate(var(--dx,0px),var(--dy,30px)) scale(calc(1 - var(--ds,0))); transition:none}
 .js.cenas .montada .monta{opacity:1; transform:none;
@@ -414,6 +419,18 @@ html.js.cenas{scroll-snap-type:y mandatory; scroll-padding-top:var(--cab,64px)}
 .js.cenas .sec-title.monta{animation:none}
 /* vídeo na cena: largura definida (sem ela o quadro encolhe) e limitada pela altura da tela, para caber com título e nota */
 .js.cenas .video{width:min(100%, calc((100vh - var(--cab,64px) - 210px) * 16 / 9))}
+/* Abertura em duas colunas nas telas de computador largas e baixas (18/12/2026): à esquerda o nome e o apresentador,
+   à direita o texto, os botões e os selos. Empilhada, ela encolhia demais para caber e a letra ficava miúda.
+   Fora disso os dois grupos não existem para o layout (display: contents) e tudo segue empilhado como antes. */
+.hero-a,.hero-b{display:contents}
+@media (min-width:1000px) and (max-height:860px) and (min-aspect-ratio:3/2){
+  .js.cenas .hero .wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); align-items:center;
+    column-gap:clamp(32px,4.5vw,72px); max-width:1220px}
+  .js.cenas .hero-a,.js.cenas .hero-b{display:block; position:relative}
+  .js.cenas .hero .title{width:min(100%,520px)}
+  .js.cenas .hero h1{margin-top:0}
+  .js.cenas .home .hero .logo-dev{width:min(100%,300px)}
+}
 /* aparelho mais fraco (classe .leve, posta pelo js/site.js): sem a aurora animada do fundo; a grade anda mais devagar */
 .leve .sky::before{animation:none}
 .leve .grid::after{animation-duration:6s}

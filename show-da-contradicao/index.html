@@ -31,7 +31,6 @@
 <link rel="preload" href="/fonts/roboto-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:"Roboto";font-style:normal;font-weight:400 900;font-display:swap;src:url(/fonts/roboto-latin.woff2) format("woff2")}</style>
 <link rel="stylesheet" href="../css/site.css">
-<link rel="stylesheet" href="../css/home.css">
 <link rel="stylesheet" href="../css/contradicao.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -62,32 +61,36 @@
   <!-- ===== Abertura ===== -->
   <section class="hero">
     <div class="wrap">
-      <img class="title" fetchpriority="high" src="../img/contradicao/titulo.webp" srcset="../img/contradicao/titulo-640.webp 640w, ../img/contradicao/titulo.webp 900w" sizes="min(88vw, 560px)" alt="Show da Contradição" width="900" height="211">
-      <p class="lema">sempre tem mais de uma certa</p>
-      <div class="host" role="img" aria-label="Davi, o apresentador, com o seu estilingue"></div>
-      <h1>O quiz bíblico em que a Bíblia dá mais de uma resposta</h1>
-      <p>Cada pergunta tem de 2 a 4 respostas certas, e cada uma vem com o seu versículo. Achou uma? Procure as outras. Elas estão no mesmo livro.</p>
-      <div class="ctas">
-        <a class="btn laranja" href="#versoes">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.08c-1.77 0-3.43.39-4.92 1.06L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
-          Baixar para Android
-        </a>
+      <div class="hero-a">
+        <img class="title" fetchpriority="high" src="../img/contradicao/titulo.webp" srcset="../img/contradicao/titulo-640.webp 640w, ../img/contradicao/titulo.webp 900w" sizes="min(88vw, 560px)" alt="Show da Contradição" width="900" height="211">
+        <p class="lema">sempre tem mais de uma certa</p>
+        <div class="host" role="img" aria-label="Davi, o apresentador, com o seu estilingue"></div>
       </div>
-      <div class="selo-free" role="note" aria-label="100% gratuito, livre de anúncios, sem compras no jogo e joga sem internet">
-        <div class="carimbo" aria-hidden="true"><b>100%</b><span>GRATUITO</span></div>
-        <ul>
-          <li><i aria-hidden="true">✓</i>Livre de anúncios</li>
-          <li><i aria-hidden="true">✓</i>Sem compras no jogo</li>
-          <li><i aria-hidden="true">✓</i>Joga sem internet</li>
+      <div class="hero-b">
+        <h1>O quiz bíblico em que a Bíblia dá mais de uma resposta</h1>
+        <p>Cada pergunta tem de 2 a 4 respostas certas, e cada uma vem com o seu versículo. Achou uma? Procure as outras. Elas estão no mesmo livro.</p>
+        <div class="ctas">
+          <a class="btn laranja" href="#versoes">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22A11.4 11.4 0 0 0 12 8.08c-1.77 0-3.43.39-4.92 1.06L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+            Baixar para Android
+          </a>
+        </div>
+        <div class="selo-free" role="note" aria-label="100% gratuito, livre de anúncios, sem compras no jogo e joga sem internet">
+          <div class="carimbo" aria-hidden="true"><b>100%</b><span>GRATUITO</span></div>
+          <ul>
+            <li><i aria-hidden="true">✓</i>Livre de anúncios</li>
+            <li><i aria-hidden="true">✓</i>Sem compras no jogo</li>
+            <li><i aria-hidden="true">✓</i>Joga sem internet</li>
+          </ul>
+          <p class="duas">No celular e no tablet</p>
+        </div>
+        <ul class="chips" aria-label="Destaques">
+          <li>+ de 180 perguntas</li>
+          <li>2 a 4 respostas certas</li>
+          <li>100% narrado</li>
+          <li>Humor ácido</li>
         </ul>
-        <p class="duas">No celular e no tablet</p>
       </div>
-      <ul class="chips" aria-label="Destaques">
-        <li>+ de 180 perguntas</li>
-        <li>2 a 4 respostas certas</li>
-        <li>100% narrado</li>
-        <li>Humor ácido</li>
-      </ul>
     </div>
   </section>
 
@@ -119,8 +122,8 @@
           <span class="tag">Celular e tablet</span><span class="carimbo-card" role="img" aria-label="Grátis e sem anúncios"><b>GRÁTIS</b><span>SEM<br>ANÚNCIOS</span></span>
           <h3>Android</h3>
           <figure class="devices combo">
-            <div class="tablet"><div class="tela slides" aria-label="Telas do jogo no tablet" role="img"><figure class="slide on"><img src="../img/contradicao/tab_menu.webp" srcset="../img/contradicao/tab_menu-480.webp 480w, ../img/contradicao/tab_menu.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Tela inicial no tablet" width="800" height="500"></figure><figure class="slide"><img src="../img/contradicao/tab_pergunta.webp" srcset="../img/contradicao/tab_pergunta-480.webp 480w, ../img/contradicao/tab_pergunta.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Pergunta no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/tab_malabaristas.webp" srcset="../img/contradicao/tab_malabaristas-480.webp 480w, ../img/contradicao/tab_malabaristas.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Malabaristas no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/tab_versoes.webp" srcset="../img/contradicao/tab_versoes-480.webp 480w, ../img/contradicao/tab_versoes.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Ajuda das Versões no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/tab_denominacoes.webp" srcset="../img/contradicao/tab_denominacoes-480.webp 480w, ../img/contradicao/tab_denominacoes.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Ajuda das Denominações no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/tab_acertou.webp" srcset="../img/contradicao/tab_acertou-480.webp 480w, ../img/contradicao/tab_acertou.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Resposta certa no tablet" width="800" height="500" loading="lazy"></figure></div></div>
-            <div class="celular"><div class="tela slides" aria-label="Telas do jogo no celular" role="img"><figure class="slide on"><img src="../img/contradicao/cel_menu.webp" srcset="../img/contradicao/cel_menu-270.webp 270w, ../img/contradicao/cel_menu.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Tela inicial no celular" width="540" height="960"></figure><figure class="slide"><img src="../img/contradicao/cel_pergunta.webp" srcset="../img/contradicao/cel_pergunta-270.webp 270w, ../img/contradicao/cel_pergunta.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Pergunta no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/cel_malabaristas.webp" srcset="../img/contradicao/cel_malabaristas-270.webp 270w, ../img/contradicao/cel_malabaristas.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Malabaristas no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/cel_versoes.webp" srcset="../img/contradicao/cel_versoes-270.webp 270w, ../img/contradicao/cel_versoes.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Ajuda das Versões no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/cel_denominacoes.webp" srcset="../img/contradicao/cel_denominacoes-270.webp 270w, ../img/contradicao/cel_denominacoes.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Ajuda das Denominações no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/cel_acertou.webp" srcset="../img/contradicao/cel_acertou-270.webp 270w, ../img/contradicao/cel_acertou.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Resposta certa no celular" width="540" height="960" loading="lazy"></figure></div></div>
+            <div class="tablet"><div class="tela slides" aria-label="Telas do jogo no tablet" role="img"><figure class="slide on"><img loading="lazy" decoding="async" src="../img/contradicao/tab_menu.webp" srcset="../img/contradicao/tab_menu-480.webp 480w, ../img/contradicao/tab_menu.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Tela inicial no tablet" width="800" height="500"></figure><figure class="slide"><img src="../img/contradicao/tab_pergunta.webp" srcset="../img/contradicao/tab_pergunta-480.webp 480w, ../img/contradicao/tab_pergunta.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Pergunta no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/tab_malabaristas.webp" srcset="../img/contradicao/tab_malabaristas-480.webp 480w, ../img/contradicao/tab_malabaristas.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Malabaristas no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/tab_versoes.webp" srcset="../img/contradicao/tab_versoes-480.webp 480w, ../img/contradicao/tab_versoes.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Ajuda das Versões no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/tab_denominacoes.webp" srcset="../img/contradicao/tab_denominacoes-480.webp 480w, ../img/contradicao/tab_denominacoes.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Ajuda das Denominações no tablet" width="800" height="500" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/tab_acertou.webp" srcset="../img/contradicao/tab_acertou-480.webp 480w, ../img/contradicao/tab_acertou.webp 800w" sizes="(max-width:680px) calc(86vw - 40px), 440px" alt="Resposta certa no tablet" width="800" height="500" loading="lazy"></figure></div></div>
+            <div class="celular"><div class="tela slides" aria-label="Telas do jogo no celular" role="img"><figure class="slide on"><img loading="lazy" decoding="async" src="../img/contradicao/cel_menu.webp" srcset="../img/contradicao/cel_menu-270.webp 270w, ../img/contradicao/cel_menu.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Tela inicial no celular" width="540" height="960"></figure><figure class="slide"><img src="../img/contradicao/cel_pergunta.webp" srcset="../img/contradicao/cel_pergunta-270.webp 270w, ../img/contradicao/cel_pergunta.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Pergunta no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/cel_malabaristas.webp" srcset="../img/contradicao/cel_malabaristas-270.webp 270w, ../img/contradicao/cel_malabaristas.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Malabaristas no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/cel_versoes.webp" srcset="../img/contradicao/cel_versoes-270.webp 270w, ../img/contradicao/cel_versoes.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Ajuda das Versões no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/cel_denominacoes.webp" srcset="../img/contradicao/cel_denominacoes-270.webp 270w, ../img/contradicao/cel_denominacoes.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Ajuda das Denominações no celular" width="540" height="960" loading="lazy"></figure><figure class="slide"><img src="../img/contradicao/cel_acertou.webp" srcset="../img/contradicao/cel_acertou-270.webp 270w, ../img/contradicao/cel_acertou.webp 540w" sizes="(max-width:680px) 32vw, 170px" alt="Resposta certa no celular" width="540" height="960" loading="lazy"></figure></div></div>
           </figure>
           <ul>
             <li>Instalado pelo Google Play</li>
@@ -129,7 +132,7 @@
           </ul>
           <div class="actions">
             <!-- endereço da loja: conferir quando o jogo estiver publicado -->
-            <a class="badge" href="https://play.google.com/store/apps/details?id=com.thmaestroapps.contradicao&referrer=utm_source%3Dsite" aria-label="Baixar no Google Play" data-goatcounter-click="clique-play-contradicao" data-goatcounter-title="Contradição: clicou no Google Play"><img src="../img/selo_google_play_ptbr.webp" alt="Disponível no Google Play" class="selo-gp" width="323" height="125"></a>
+            <a class="badge" href="https://play.google.com/store/apps/details?id=com.thmaestroapps.contradicao&referrer=utm_source%3Dsite" aria-label="Baixar no Google Play" data-goatcounter-click="clique-play-contradicao" data-goatcounter-title="Contradição: clicou no Google Play"><img loading="lazy" decoding="async" src="../img/selo_google_play_ptbr.webp" alt="Disponível no Google Play" class="selo-gp" width="323" height="125"></a>
           </div>
         </article>
       </div>

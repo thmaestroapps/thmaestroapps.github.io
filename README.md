@@ -21,7 +21,7 @@ Site estático publicado pelo GitHub Pages direto da branch `main` (cada push va
 | `/termos/` | Termos gerais da TH Maestro Apps (valem para todos os produtos, sem citar nenhum pelo nome) |
 | `/android/`, `/windows/`, `/android-windows/` | Só redirecionam para os endereços novos dentro de `/show-do-galardao/`, mantendo `?cid=` e `#` (links antigos de anúncios, vídeos e apps já instalados) |
 
-`css/site.css` e `js/site.js` servem todas as páginas com o cabeçalho comum. `css/home.css` + `js/home.js` = tema da TH Maestro Apps (palco preto e dourado, notas), usado na inicial e nos termos (desde 17/12/2026), e cartões dos apps
+`css/site.css` e `js/site.js` servem todas as páginas com o cabeçalho comum. `css/home.css` + `js/home.js` = tema da TH Maestro Apps (palco preto e dourado, notas), usado na inicial e nos termos (desde 17/12/2026; a Contradição não baixa mais: o botão laranja foi para o `site.css`), e cartões dos apps
 e botão laranja; `css/contradicao.css` + `js/contradicao.js` = nuvens, relâmpagos, fogo e brasas do Contradição.
 As páginas `android/` e `windows/` do Galardão têm CSS e JS próprios embutidos. Imagens dos apps em `img/apps/`,
 prints do Contradição em `img/contradicao/` (gerados dos prints de loja do repositório do jogo).
@@ -37,10 +37,15 @@ prints do Contradição em `img/contradicao/` (gerados dos prints de loja do rep
 
 ## Comportamentos da página inicial (js/site.js)
 
-- **Modo "cenas" (computador, tela a partir de 1000×560):** a rolagem encaixa uma seção por vez (cada volta da roda,
+- **Modo "cenas" (computador, tela a partir de 1000×500):** a rolagem encaixa uma seção por vez (cada volta da roda,
   seta ou Page Up/Down = uma seção; o rodapé é a última parada). Ao chegar, a seção se monta sozinha (peças com
   `.monta` entram em sequência; os atrasos ficam no objeto `CENAS`); ao sair, desmonta. Cada seção tem a altura exata
-  da tela abaixo do cabeçalho e é reduzida (`--fit`) se o conteúdo não couber. Só liga na inicial (`temCenas`).
+  da tela abaixo do cabeçalho; `encaixar()` mede o conteúdo de verdade, reduz (`--fit`) se não couber e o põe no MEIO
+  dessa área (`--centro`; o `--dy` é das peças que entram). Se alguma seção ficaria menor que 60% (`FIT_MIN`), a página
+  volta para a rolagem normal. Liga nas páginas com abertura (`temCenas`).
+- **Telas largas e baixas (18/12/2026):** de 1000 px de largura, até 860 px de altura e proporção a partir de 3:2, a
+  abertura fica em duas colunas (`.hero-a` nome e apresentador, `.hero-b` texto, botões e selos; fora disso os dois
+  grupos são `display: contents` e tudo segue empilhado) e, na Contradição, o cartão de download fica deitado.
 - **Celular, telas baixas ou "reduzir animações":** rolagem normal; os blocos aparecem ao entrar na tela e se
   desfazem ao subir (`revelar`).
 - **Barra de progresso do topo:** enche até a seção "Escolha a sua versão" (`fimVersoes`).
