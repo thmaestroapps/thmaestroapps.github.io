@@ -22,7 +22,7 @@ Site estático publicado pelo GitHub Pages direto da branch `main` (cada push va
 | `/android/`, `/windows/`, `/android-windows/` | Só redirecionam para os endereços novos dentro de `/show-do-galardao/`, mantendo `?cid=` e `#` (links antigos de anúncios, vídeos e apps já instalados) |
 
 `css/site.css` e `js/site.js` servem todas as páginas com o cabeçalho comum. `css/home.css` + `js/home.js` = tema da TH Maestro Apps (palco preto e dourado, notas), usado na inicial e nos termos (desde 17/12/2026; a Contradição não baixa mais: o botão laranja foi para o `site.css`), e cartões dos apps
-e botão laranja; `css/contradicao.css` + `js/contradicao.js` = nuvens, relâmpagos, fogo e brasas do Contradição.
+e botão laranja; `css/contradicao.css` + `js/contradicao.js` = nuvens, relâmpagos, fogo e brasas do Contradição (o fogo e as brasas são um canvas com as mesmas contas do `StormBackdrop.kt` do jogo, desde 18/12/2026: para mudar, mudar lá também).
 As páginas `android/` e `windows/` do Galardão têm CSS e JS próprios embutidos. Imagens dos apps em `img/apps/`,
 prints do Contradição em `img/contradicao/` (gerados dos prints de loja do repositório do jogo).
 
