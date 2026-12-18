@@ -72,6 +72,7 @@ prints do Contradição em `img/contradicao/` (gerados dos prints de loja do rep
 - **SEO:** a inicial tem `twitter:card` e dados estruturados (organização, site e os dois apps, grátis, com os links das
   lojas). Sem nota/avaliação nos dados estruturados: o Google só aceita nota real.
   `/android` e `/windows` são `noindex` (abrem a loja sozinhas; servem para anúncios e links) e ficam **fora** do `sitemap.xml`.
+  `/termos/` também é `noindex` e fica fora do sitemap (18/12/2026): continua no ar pelo link (as lojas só exigem que abra), mas não aparece na busca.
 - **Sem pulo ao carregar (`/android` e `/windows`):** um script curto logo depois dos quadros (`mostra-cedo`) já mostra o
   quadro certo do aparelho (e o QR no `/windows`) antes do primeiro desenho; o script do fim repete sem efeito. Ao mudar
   a detecção de aparelho no script do fim, mudar ali também.
